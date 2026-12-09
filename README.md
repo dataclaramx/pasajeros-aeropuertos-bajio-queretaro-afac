@@ -33,7 +33,7 @@ El archivo original de la AFAC no se incluye en este repositorio: se descarga di
 | R | `calculos/m1_verif_R.R` | `resultados/salida_R.txt` |
 | Excel con fórmulas visibles | `verificacion/Verificacion_Excel_formulas_M1.xlsx` | Hoja `cifras`: cada cifra de la nota con su fórmula SUMIFS |
 
-Las tres herramientas coinciden en todas las cifras de la nota. Además, un revisor independiente (otro agente de IA que no hizo el trabajo) recalculó desde cero todas las cifras a partir del Excel de la AFAC, sin ver nuestros programas, y todas coincidieron. El total de enero a septiembre se cotejó contra el reporte oficial en PDF de la AFAC (septiembre de 2026, p. 2) y coincide.
+Las tres herramientas coinciden en todas las cifras de la nota. Además, un revisor independiente (otro agente de IA que no hizo el trabajo) recalculó desde cero todas las cifras a partir del Excel de la AFAC, sin ver nuestros programas, y todas coincidieron. El total de enero a septiembre se cotejó contra el reporte oficial en PDF de la AFAC (septiembre de 2026, p. 2) y coincide. También se cotejó contra el reporte de octubre de 2026 (PDF, pp. 3-5, en miles; https://www.gob.mx/cms/uploads/attachment/file/1118399/producto-aeropuertos-es-oct-26-27112026.pdf): coinciden el total y los internacionales del Bajío, los internacionales de Querétaro, y el total, los nacionales y los internacionales del país. El total y los nacionales de Querétaro no vienen en ese reporte (van en "Otros"); esos quedaron verificados con los programas.
 
 ## Cómo repetir los cálculos
 
